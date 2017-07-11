@@ -1,8 +1,8 @@
-Introduction
+# Introduction
 
 The HTML5 browser is a DHTML application that uses the Atmos JavaScript API to communicate with an Atmos instance and displays a file-browser-style interface to the user for interaction. One might compare it to AtmosFox or AtmosChrome (currently in beta) except that this app is pure HTML5, works in multiple browsers and does not require any client plug-ins.
 
-Installation
+# Installation
 
 In the future, this app may be included as a feature of Atmos, but for now, you must install it on the Atmos instance to which it will connect (or it must be hosted on the same domain due to AJAX restrictions). To install on your Atmos system:
 
@@ -16,21 +16,24 @@ On Windows: upload.bat main.html /remote/path/to/install On OSX: upload.sh main.
 
 Copy the URL and paste it into a web browser. You should be prompted for credentials. Once you enter them, you should see the root directory of the Atmos namespace.
 
-Browser Compatibility
+# Browser Compatibility
 
 Here is a browser compatibility matrix.
 
-| Atmos Version | Internet Explorer 8+ | Chrome 14+ | Safari 5.1+ | Firefox 3.6+ | |:--------------|:---------------------|:-----------|:------------|:-------------| | v1.4.0 - 2.0.2 | No | Yes* | Yes* | Yes* | | v2.0.3+ | Yes | Yes | Yes | Yes |
+| Atmos Version | Internet Explorer 8+ | Chrome 14+ | Safari 5.1+ | Firefox 3.6+ |
+|:--------------|:---------------------|:-----------|:------------|:-------------|
+| v1.4.0 - 2.0.2 | No | Yes* | Yes* | Yes* |
+| v2.0.3+ | Yes | Yes | Yes | Yes |
 
 *This version of Atmos does not support direct-to-folder downloads through a web browser (the Content-Disposition header). Although you cannot use the "Download" link/button, you can "Open" files and use the browser's Save-As feature as a work-around.
 
 At this time there is no plan to support IE6.
 
-Credentials
+# Credentials
 
 This application uses the HTML5 local storage API to store your credentials on your local machine. The secret key is AES encrypted first. Once credentials are entered, the app will use them and bypass the credentials screen. You can change your credentials at any time using the link in the top-right.
 
-Usage Notes
+# Usage Notes
 
 When in Object API mode, you can type an objectId into the location bar to search for it
 In all browsers except Internet Explorer, you can drag files into the file list to upload them. You should see a green box around the file list while dragging if this feature is available.
